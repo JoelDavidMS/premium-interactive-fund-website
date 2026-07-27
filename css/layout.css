@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Inter,sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        var(--bg-start),
+        var(--bg-middle),
+        var(--bg-end)
+    );
+
+    color:var(--text);
+
+    overflow:hidden;
+
+    height:100vh;
+
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+}
+
+
+.hero{
+
+    perspective:1600px;
+
+}
+
+.card{
+
+    transform-style:preserve-3d;
+
+    will-change:transform;
+
+}
+
+.scene{
+
+    will-change:transform;
+
+}
+
+.background{
+
+    will-change:transform;
+
+}

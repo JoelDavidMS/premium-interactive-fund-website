@@ -1,0 +1,202 @@
+/* ===========================
+   PAYMENT PAGE
+=========================== */
+
+.paymentPage{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:120px 20px;
+
+}
+
+.paymentCard{
+
+    width:100%;
+    max-width:600px;
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:35px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:0 25px 80px rgba(0,0,0,.08);
+
+}
+
+.paymentCard h1{
+
+    font-size:2.5rem;
+
+    margin-bottom:15px;
+
+}
+
+.paymentCard p{
+
+    color:#666;
+
+    margin-bottom:30px;
+
+}
+
+.bankBox{
+
+    background:rgba(255,255,255,.65);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+}
+
+.bankBox h3{
+
+    color:#49c964;
+
+    font-size:1.2rem;
+
+    margin-bottom:10px;
+
+}
+
+.bankBox h2{
+
+    font-size:1.5rem;
+
+    margin-bottom:20px;
+
+}
+
+.accountNumber{
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    letter-spacing:3px;
+
+    margin-bottom:20px;
+
+}
+
+.copyButton{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#49c964;
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.copyButton:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(73,201,100,.35);
+
+}
+
+.amountBox{
+
+    background:rgba(255,255,255,.65);
+
+    border-radius:25px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+}
+
+.amountBox span{
+
+    display:block;
+
+    color:#666;
+
+    margin-bottom:10px;
+
+}
+
+.amountBox h2{
+
+    font-size:3rem;
+
+    color:#49c964;
+
+}
+
+.paymentCard small{
+
+    display:block;
+
+    margin-top:25px;
+
+    color:#666;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .paymentCard{
+
+        padding:30px;
+
+    }
+
+    .paymentCard h1{
+
+        font-size:2rem;
+
+    }
+
+    .accountNumber{
+
+        font-size:1.5rem;
+
+        letter-spacing:1px;
+
+        word-break:break-word;
+
+    }
+
+    .amountBox h2{
+
+        font-size:2.3rem;
+
+    }
+
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Help Fund Me</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <canvas id="particleCanvas"></canvas>
+
+<!-- Mouse Glow -->
+<div id="cursorGlow"></div>
+
+
+<!-- Loading Screen -->
+
+<div class="loader">
+
+    <div class="loaderLogo">
+
+        JD
+
+    </div>
+
+    <div class="loadingText">
+
+        Trust the process...
+
+    </div>
+
+    <div class="progressBar">
+
+        <div class="progress"></div>
+
+    </div>
+
+</div>
+
+<!-- Background -->
+
+<div class="background" id="background">
+
+    <div class="sparkles">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+    </div>
+
+    <div class="aurora"></div>
+
+    <div class="blob blob1"></div>
+
+    <div class="blob blob2"></div>
+
+    <div class="blob blob3"></div>
+
+    
+
+</div>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">
+
+        Joel-David
+
+    </div>
+
+    <div class="navLinks">
+
+        <a href="#">Home</a>
+
+        <a href="fund.html">Fund Now</a>
+
+    </div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero" id="hero">
+
+    <div class="card leftCard" id="leftCard">
+
+        <div class="shine"></div>
+
+        <div class="profileCircle">
+
+            JD
+
+        </div>
+
+        <h1>
+
+            <span id="typing"></span>
+
+            <span class="blink">|</span>
+
+        </h1>
+
+        <p id="story">
+
+        </p>
+
+    </div>
+<div class="rightSide">
+    
+    <div class="card rightCard" id="rightCard">
+
+        <div class="shine"></div>
+
+     <div class="scene" id="scene">
+        <div class="goalInfo">
+
+    <p class="goalTitle">Funding Goal</p>
+
+    <h2>
+        <span id="currentAmount">₦0</span>
+        /
+        <span>₦40,000</span>
+    </h2>
+
+    <div class="progressBar2">
+
+        <div class="progressFill"></div>
+
+    </div>
+
+    <p id="goalPercent">5% Complete</p>
+
+    <p id="remainingAmount"></p>
+
+</div>
+
+    <div class="tankContainer">
+
+        <div class="glassHighlight"></div>
+
+        <div class="tank">
+
+            <div class="liquid">
+
+                <svg class="wave wave1" viewBox="0 0 1200 120">
+                    <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 V120 H0 Z"/>
+                </svg>
+
+                <svg class="wave wave2" viewBox="0 0 1200 120">
+                    <path d="M0,60 C250,0 450,120 700,60 C950,0 1100,120 1200,60 V120 H0 Z"/>
+                </svg>
+
+                <div class="bubble b1"></div>
+                <div class="bubble b2"></div>
+                <div class="bubble b3"></div>
+                <div class="bubble b4"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+      
+    </div>
+
+    <a href="fund.html" class="fundButton">
+    Fund Now ❤️
+</a>
+</div>
+  <div id="blobMessage" class="blobMessage">
+            Hi! 👋
+        </div>
+
+    <div class="blobMascot">
+
+        <img src="assets/svg/blob.svg" id="blob" alt="">
+
+     <div class="eyes">
+
+        <div class="eye leftEye">
+            <div class="pupil"></div>
+            <div class="shine"></div>
+        </div>
+
+        <div class="eye rightEye">
+            <div class="pupil"></div>
+            <div class="shine"></div>
+        </div>
+
+    </div>
+
+        <div class="blobShadow"></div>
+
+        
+
+</div>
+
+   
+</div>
+
+
+</section>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+
+<script src="js/particles.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/main.js"></script>
+<script src="js/sprout.js"></script>
+<script type="module" src="js/firebase.js"></script>
+</body>
+
+</html>

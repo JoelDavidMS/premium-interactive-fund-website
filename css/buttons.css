@@ -1,0 +1,59 @@
+.fundButton{
+
+    display:block;
+
+    margin:40px auto 0;
+
+    position: relative;
+
+    top: 24px;
+    padding:18px 42px;
+
+    border:none;
+
+    border-radius:999px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:white;
+
+    background:linear-gradient(135deg,#67db74,#45c55a);
+
+    cursor:pointer;
+
+    transition:
+    transform .25s,
+    box-shadow .25s;
+
+    box-shadow:
+    0 20px 40px rgba(71, 224, 102, 0.35);
+
+    animation:buttonPulse 2.5s infinite;
+
+}
+
+.fundButton:hover{
+
+    transform:translateY(-6px) scale(1.05);
+
+    box-shadow:
+    0 30px 55px rgba(58,180,82,.5);
+
+}
+
+.fundButton{
+
+display:inline-flex;
+justify-content:center;
+align-items:center;
+
+text-decoration:none;
+
+}
+
+.fundButton{
+    position: relative;
+    z-index: 9999;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fund Me</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <nav>
+
+    <div class="logo">Joel-David</div>
+
+    <div class="navLinks">
+        <a href="index.html">Home</a>
+    </div>
+
+</nav>
+
+<section class="fundPage">
+
+    <div class="fundCard">
+
+        <h1>Help Me Reach My Goal ❤️</h1>
+
+        <p>
+            Every contribution brings me closer to building more amazing
+            projects. Thank you for being part of the journey.
+        </p>
+
+        <div class="fundStats">
+
+            <h2 id="currentAmount">₦2,450</h2>
+
+            <span>of ₦40,000 Goal</span>
+
+        </div>
+
+        <div class="progressTrack">
+
+            <div class="progressFill"></div>
+
+        </div>
+
+        <p id="goalPercent">6% Complete</p>
+        <p id="remainingAmount"></p>
+
+        <div class="donationGrid">
+
+            <button class="donationCard">₦500</button>
+            <button class="donationCard">₦1,000</button>
+            <button class="donationCard">₦5,000</button>
+            <button class="donationCard">₦10,000</button>
+
+        </div>
+
+        <input
+        class="customAmount"
+        type="number"
+        placeholder="Enter Custom Amount">
+
+        <button class="fundButton">
+
+            Continue ❤️
+
+        </button>
+
+        <small>
+
+            🔒 Secure payment powered by Paystack
+
+        </small>
+
+    </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script type="module" src="js/fund.js"></script>
+<script type="module" src="js/firebase.js"></script>
+
+
+</body>
+
+</html>

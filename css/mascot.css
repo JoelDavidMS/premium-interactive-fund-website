@@ -1,0 +1,72 @@
+.blobMascot{
+
+    position:absolute;
+
+    top:160px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    z-index:9999;
+
+    cursor:pointer;
+
+}
+#blob{
+    position: relative;
+    top: 30px;
+
+    width:150px;
+    display: block;
+
+}
+
+#blobBody{
+
+    filter:
+
+        drop-shadow(0 20px 30px rgba(0,0,0,.12));
+
+}
+
+#leftEyeGroup{
+
+    transform-origin:center;
+
+    animation:blink 6s infinite;
+
+}
+
+#rightEyeGroup{
+
+    transform-origin:center;
+
+    animation:blink 6s infinite;
+
+}
+
+.puppy{
+
+    position:absolute;
+
+    left:60px;
+
+    bottom:40px;
+
+}
+
+.puppyFace{
+
+    font-size:70px;
+
+    transition:.4s;
+
+    transform-origin:center;
+
+}
+
+
+.blobShadow{
+    pointer-events:none;
+}

@@ -1,0 +1,45 @@
+<svg width="220" height="220" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+
+        <linearGradient id="blobGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+
+            <stop offset="0%" stop-color="#7DF58E"/>
+
+            <stop offset="100%" stop-color="#49C964"/>
+
+        </linearGradient>
+
+    </defs>
+
+    <!-- Body -->
+    <path id="blobBody"
+        d="M110 30
+        C160 30 190 70 185 120
+        C180 170 150 195 110 195
+        C70 195 40 170 35 120
+        C30 70 60 30 110 30Z"
+        fill="url(#blobGradient)"
+    />
+
+    <!-- Left Eye -->
+    <circle id="leftEye" cx="82" cy="95" r="14" fill="#222"/>
+
+    <!-- Right Eye -->
+    <circle id="rightEye" cx="138" cy="95" r="14" fill="#222"/>
+
+    <!-- Eye Highlights -->
+    <circle cx="78" cy="90" r="4" fill="white"/>
+
+    <circle cx="134" cy="90" r="4" fill="white"/>
+
+    <!-- Smile -->
+    <path
+        d="M85 135 Q110 155 135 135"
+        stroke="#1F522A"
+        stroke-width="6"
+        fill="none"
+        stroke-linecap="round"
+    />
+
+</svg>

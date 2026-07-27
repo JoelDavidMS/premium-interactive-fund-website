@@ -1,0 +1,129 @@
+.background{
+
+    position:fixed;
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-10;
+
+    isolation:isolate;
+
+}
+
+.blob{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(140px);
+    animation:float 30s ease-in-out infinite alternate;
+    opacity:.7;
+}
+
+.blob1{
+    background:var(--blob-green);
+    
+    width:500px;
+    height:500px;
+    top:-150px;
+    left:-100px;
+}
+
+.blob2{
+    background:var(--blob-blue);
+    width:600px;
+    height:600px;
+    right:-200px;
+    top:150px;
+    animation-duration:24s;
+}
+
+.blob3{
+    background:var(--blob-purple);
+    width:400px;
+    height:400px;
+    bottom:-150px;
+    left:45%;
+}
+
+#cursorGlow{
+    position:fixed;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    pointer-events:none;
+    background:radial-gradient(circle,rgba(255,255,255,.45),transparent 70%);
+    transform:translate(-50%,-50%);
+    mix-blend-mode:screen;
+    z-index:-5;
+    transition:.08s;
+}
+
+#particleCanvas{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-8;
+    pointer-events:none;
+}
+
+.aurora{
+
+    position:absolute;
+    inset:-20%;
+
+    background:
+    radial-gradient(circle at 20% 30%, var(--aurora-green), transparent 30%),
+    radial-gradient(circle at 80% 20%, var(--aurora-purple), transparent 35%),
+    radial-gradient(circle at 50% 80%, var(--aurora-blue), transparent 40%);
+
+    filter:blur(80px);
+
+    animation:auroraMove 18s ease-in-out infinite alternate;
+
+    --aurora-green:rgba(120,235,132,.35);
+    --aurora-purple:rgba(180,150,255,.30);
+    --aurora-blue:rgba(120,220,255,.30);
+
+}
+
+.sparkles{
+
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+
+}
+
+.sparkles span{
+
+    position:absolute;
+
+    width:4px;
+    height:4px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.9);
+
+    opacity:.6;
+
+    animation:sparkle 6s linear infinite;
+
+}
+
+.background{
+
+    transition:transform 1.5s ease;
+
+    will-change:transform;
+
+}
+
+.sparkles span:nth-child(1){top:18%;left:12%;animation-delay:0s;}
+.sparkles span:nth-child(2){top:70%;left:22%;animation-delay:1s;}
+.sparkles span:nth-child(3){top:42%;left:80%;animation-delay:2s;}
+.sparkles span:nth-child(4){top:82%;left:65%;animation-delay:3s;}
+.sparkles span:nth-child(5){top:30%;left:55%;animation-delay:4s;}
+.sparkles span:nth-child(6){top:15%;left:90%;animation-delay:5s;}

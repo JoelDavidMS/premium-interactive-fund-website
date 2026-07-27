@@ -1,0 +1,71 @@
+.card{
+    position:relative;
+    overflow:hidden;
+    width:100%;
+    max-width:480px;
+    min-height:400px;
+    padding:45px;
+    background:rgba(255,255,255,.45);
+    backdrop-filter:blur(20px);
+    border-radius:40px;
+    box-shadow:0 25px 80px rgba(0,0,0,.08);
+    transition:transform .5s, box-shadow .5s;
+}
+
+.card:hover{
+    box-shadow:0 40px 100px rgba(0,0,0,.15);
+}
+
+.profileCircle{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:800;
+    margin-bottom:30px;
+}
+
+.shine{
+    position:absolute;
+    top:-200px;
+    left:-120px;
+    width:120px;
+    height:800px;
+    background:rgba(255,255,255,.45);
+    transform:rotate(30deg);
+    filter:blur(18px);
+    pointer-events:none;
+    transition:.8s;
+}
+
+.card:hover .shine{
+    left:650px;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    padding:2px;
+    border-radius:40px;
+    background:linear-gradient(135deg,
+        rgba(255,255,255,.7),
+        transparent,
+        rgba(255,255,255,.5));
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor;
+    mask-composite:exclude;
+    pointer-events:none;
+    animation:borderGlow 5s linear infinite;
+}
+
+
+.card.rightCard{
+    min-height:700px;
+}

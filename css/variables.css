@@ -1,0 +1,33 @@
+:root{
+
+    /* Background */
+    --bg-start:#eef5f1;
+    --bg-middle:#f5f7fb;
+    --bg-end:#f7f2ff;
+
+    /* Text */
+    --text:#222;
+
+    /* Glass */
+    --glass:rgba(255,255,255,.45);
+
+    /* Tank */
+    --green:#59d66f;
+    --greenLight:#78eb84;
+    --greenDark:#49c964;
+
+    /* Shadows */
+    --shadow:rgba(0,0,0,.08);
+
+    /* Radius */
+    --radius:40px;
+
+    /* Animation */
+    --transition:.4s ease;
+
+
+    --blob-green:#a8f0b6;
+    --blob-blue:#b6dcff;
+    --blob-purple:#d7c4ff;
+
+}
