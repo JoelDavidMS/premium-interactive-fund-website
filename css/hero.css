@@ -1,13 +1,10 @@
 .hero{
-
-    height:100vh;
-
     display:flex;
-
     justify-content:center;
+    align-items:flex-start;
+    gap:60px;
 
-    align-items:center;
+    min-height:100vh;
 
-    gap:80px;
-
+    padding:120px 40px 80px;
 }

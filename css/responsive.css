@@ -1,0 +1,252 @@
+/* ================================= */
+/* TABLETS */
+/* ================================= */
+
+@media (max-width:1024px){
+
+.hero{
+
+    gap:40px;
+
+    padding:120px 30px;
+
+}
+
+}
+
+
+
+/* ================================= */
+/* PHONES */
+/* ================================= */
+
+@media (max-width:768px){
+
+body{
+
+    overflow-x:hidden;
+
+}
+
+.hero{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+}
+
+
+.card{
+
+    max-width:420px;
+
+    min-height:auto;
+
+    padding:30px;
+
+}
+
+.leftCard{
+
+    order:1;
+
+}
+
+
+
+nav{
+
+    padding:20px;
+
+}
+
+.navLinks{
+
+    gap:20px;
+
+}
+
+.profileCircle{
+
+    width:90px;
+    height:90px;
+    font-size:2rem;
+
+}
+
+.leftCard h1{
+
+    font-size:2.5rem;
+
+}
+
+.leftCard p{
+
+    font-size:1rem;
+
+    line-height:1.5;
+
+}
+
+
+
+.rightSide{
+
+    order: 2;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    width:100%;
+
+    position:relative;
+
+}
+
+.rightCard{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.scene{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.goalInfo{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.tank{
+
+    width:170px;
+    height:300px;
+
+}
+
+.tankContainer{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+.blobMascot{
+
+    position:relative;
+
+    bottom: 580px;
+
+    left:auto;
+
+    transform:none;
+    
+
+
+}
+.fundButton{
+
+    width:100%;
+
+    margin-top:20px;
+
+}
+
+
+
+
+
+.tankContainer{
+
+    margin-top:70px;
+
+}
+
+
+
+.blobMascot{
+
+    position:relative;
+
+    top:auto;
+
+    left:auto;
+
+    transform:none;
+
+    margin:20px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+.fundButton{
+
+    position:relative;
+
+    margin-top:25px;
+
+}
+
+
+
+
+}
+
+
+
+/* ================================= */
+/* SMALL PHONES */
+/* ================================= */
+
+@media (max-width:480px){
+
+.hero{
+
+    padding:100px 15px 50px;
+
+}
+
+.card{
+
+    padding:30px;
+
+}
+
+h1{
+
+    font-size:2.2rem;
+
+}
+
+}
+
+
+

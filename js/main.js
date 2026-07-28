@@ -18,6 +18,7 @@ const blobMascot = document.querySelector(".blobMascot");
 const shadow = document.querySelector(".blobShadow");
 
 
+
 // =============================
 // CURSOR GLOW
 // =============================
@@ -185,7 +186,7 @@ function type() {
     } else {
 
         story.innerHTML =
-            "I built this little interactive experience because asking in a normal way felt boring. If you're here, thanks for taking a look ❤️";
+            "I built this little interactive experience to show how i  really need the money . If you're here, thanks for taking a look ❤️";
 
     }
 

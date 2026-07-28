@@ -168,35 +168,3 @@
 /* ===========================
    MOBILE
 =========================== */
-
-@media(max-width:768px){
-
-    .paymentCard{
-
-        padding:30px;
-
-    }
-
-    .paymentCard h1{
-
-        font-size:2rem;
-
-    }
-
-    .accountNumber{
-
-        font-size:1.5rem;
-
-        letter-spacing:1px;
-
-        word-break:break-word;
-
-    }
-
-    .amountBox h2{
-
-        font-size:2.3rem;
-
-    }
-
-}

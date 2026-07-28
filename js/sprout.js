@@ -15,6 +15,8 @@ class Sprout{
         this.pupils=document.querySelectorAll(".pupil");
         this.eyes=document.querySelectorAll(".eye");
 
+        const isTouchDevice ='ontouchstart' in window || navigator.maxTouchPoints > 0;
+
 
 
         // =============================
@@ -322,6 +324,39 @@ class Sprout{
     });
 
 
+    blob.addEventListener("touchend",()=>{
+
+    gsap.to(blob,{
+        scale:1,
+        rotation:0,
+        duration:.25
+    });
+
+});
+
+
+    fundButton.addEventListener("touchstart",()=>{
+
+    sprout.say("Let's do this! ❤️");
+
+    gsap.to(".eye",{
+        scale:1.15,
+        duration:.2
+    });
+
+  });
+
+
+  blob.addEventListener("touchstart",()=>{
+
+    gsap.to(blob,{
+        scale:1.08,
+        rotation:8,
+        duration:.25
+    });
+
+  });
+
 
 
     this.fundButton.addEventListener("mouseleave",()=>{
@@ -369,6 +404,11 @@ startIdle(){
     },15000);
 
 }
+
+
+
+
+
 
 
 

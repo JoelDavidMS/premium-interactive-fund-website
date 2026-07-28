@@ -17,20 +17,23 @@ body{
 
     color:var(--text);
 
-    overflow:hidden;
+    overflow-x:hidden;
+    overflow-y:auto;
 
-    height:100vh;
+    min-height:100vh;
 
 }
 
 .hero{
-    height:100vh;
     display:flex;
     justify-content:center;
-    align-items:center;
-    gap:80px;
-}
+    align-items:flex-start;
+    gap:60px;
 
+    min-height:100vh;
+
+    padding:120px 40px 80px;
+}
 
 .hero{
 
