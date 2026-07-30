@@ -4,7 +4,7 @@ import {
     getDocs
 } from "./firebase.js";
 
-const goal = 40000;
+const goal = 100000;
 
 async function loadDonations() {
 
@@ -16,7 +16,7 @@ async function loadDonations() {
 
         const data = doc.data();
 
-        if (data.status === "confirmed") {
+        if (data.status === "yes") {
             current += Number(data.amount || 0);
         }
 

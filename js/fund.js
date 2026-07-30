@@ -59,7 +59,7 @@ async function loadFundData() {
 
         }
 
-        const goal = Number(fundSnap.data().goal || 40000);
+        const goal = Number(fundSnap.data().goal || 100000);
 
         // Calculate current from confirmed payments
         let current = 0;
