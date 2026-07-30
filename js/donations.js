@@ -10,7 +10,7 @@ async function loadDonations() {
 
     let current = 0;
 
-    const snapshot = await getDocs(collection(db, "donations"));
+    const snapshot = await getDocs(collection(db, "payments"));
 
     snapshot.forEach(doc => {
 
