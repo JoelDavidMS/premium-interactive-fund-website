@@ -16,7 +16,7 @@ async function loadDonations() {
 
         const data = doc.data();
 
-        if (data.status === "yes") {
+        if (data.status === "confirmed") {
             current += Number(data.amount || 0);
         }
 
