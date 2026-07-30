@@ -16,14 +16,16 @@ async function loadDonations() {
 
         const data = doc.data();
 
-        // Count every donation while testing
-        current += Number(data.amount || 0);
+        if (data.status === "confirmed") {
+            current += Number(data.amount || 0);
+        }
 
     });
 
     updateProgress(current);
 
 }
+
 
 function updateProgress(current){
 
@@ -42,21 +44,27 @@ function updateProgress(current){
         ease:"power2.out"
     });
 
+
     document.getElementById("goalPercent").textContent =
         Math.round(percent) + "% Complete";
+
 
     document.getElementById("remainingAmount").textContent =
         "₦" + remaining.toLocaleString() + " remaining";
 
+
     const currentAmount =
         document.getElementById("currentAmount");
 
+
     const money = { value: 0 };
+
 
     gsap.to(money,{
         value: current,
         duration:2,
         ease:"power2.out",
+
         onUpdate(){
 
             currentAmount.textContent =
@@ -66,5 +74,6 @@ function updateProgress(current){
     });
 
 }
+
 
 window.addEventListener("load", loadDonations);
