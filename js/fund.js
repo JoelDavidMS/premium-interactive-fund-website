@@ -3,7 +3,13 @@
 // =============================
 
 import { db } from "./firebase.js";
-import { doc, getDoc } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-firestore.js";
+
+import {
+    doc,
+    getDoc,
+    collection,
+    getDocs
+} from "https://www.gstatic.com/firebasejs/12.16.0/firebase-firestore.js";
 
 
 // =============================
@@ -35,26 +41,44 @@ amountButtons.forEach(button => {
 
 
 // =============================
-// LOAD FIRESTORE DATA
+// LOAD FUND DATA
 // =============================
 
 async function loadFundData() {
 
     try {
 
-        const docRef = doc(db, "fund", "progress");
-        const docSnap = await getDoc(docRef);
+        // Get goal from Firestore
+        const fundRef = doc(db, "fund", "progress");
+        const fundSnap = await getDoc(fundRef);
 
-        if (!docSnap.exists()) {
+        if (!fundSnap.exists()) {
 
             console.log("Fund document not found.");
             return;
 
         }
 
-        const data = docSnap.data();
+        const goal = Number(fundSnap.data().goal || 40000);
 
-        updateUI(data.current, data.goal);
+        // Calculate current from confirmed payments
+        let current = 0;
+
+        const paymentSnapshot = await getDocs(collection(db, "payments"));
+
+        paymentSnapshot.forEach(doc => {
+
+            const data = doc.data();
+
+            if (data.status === "confirmed") {
+
+                current += Number(data.amount || 0);
+
+            }
+
+        });
+
+        updateUI(current, goal);
 
     } catch (error) {
 
@@ -73,7 +97,6 @@ function updateUI(raised, goal) {
 
     const percent = (raised / goal) * 100;
 
-    // Current Amount
     const currentAmount = document.getElementById("currentAmount");
 
     if (currentAmount) {
@@ -83,7 +106,6 @@ function updateUI(raised, goal) {
 
     }
 
-    // Percentage
     const goalPercent = document.getElementById("goalPercent");
 
     if (goalPercent) {
@@ -93,7 +115,6 @@ function updateUI(raised, goal) {
 
     }
 
-    // Remaining
     const remaining = document.getElementById("remainingAmount");
 
     if (remaining) {
@@ -103,7 +124,6 @@ function updateUI(raised, goal) {
 
     }
 
-    // Progress Bar
     gsap.set(".progressFill", {
         width: "0%"
     });
@@ -118,7 +138,6 @@ function updateUI(raised, goal) {
 
     });
 
-    // Animated Counter
     const money = {
         value: 0
     };
@@ -184,6 +203,10 @@ gsap.from(".donationCard", {
 
 loadFundData();
 
+
+// =============================
+// CONTINUE BUTTON
+// =============================
 
 const continueButton = document.querySelector(".fundButton");
 
