@@ -4,7 +4,7 @@ import {
     getDocs
 } from "./firebase.js";
 
-const goal = 100000;
+const goal = 40000;
 
 async function loadDonations() {
 
